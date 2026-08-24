@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" role="img" aria-label="Tritech Computers &amp; Engineers">
+  <!-- Tritech horizontal lockup — mark + wordmark, for light backgrounds -->
+  <defs>
+    <linearGradient id="lg-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hex shield mark -->
+  <g transform="translate(4 8)">
+    <path d="M24 2 44 13v22L24 46 4 35V13z"
+          fill="none" stroke="url(#lg-mark)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M16 18h16M24 18v13"
+          fill="none" stroke="#0F172A" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="66" y="33"
+        font-family="Poppins, 'Segoe UI', system-ui, sans-serif"
+        font-size="24" font-weight="700" letter-spacing="-0.5"
+        fill="#0F172A">Tritech</text>
+  <text x="66" y="49"
+        font-family="Inter, 'Segoe UI', system-ui, sans-serif"
+        font-size="10.5" font-weight="500" letter-spacing="1.6"
+        fill="#64748B">COMPUTERS &amp; ENGINEERS</text>
+</svg>

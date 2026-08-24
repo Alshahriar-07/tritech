@@ -1,0 +1,168 @@
+:root {
+  /* ---- Core palette — the only place a brand colour is literally declared -- */
+  --primary: #0a192f; /* deep navy — dark surfaces, headings, footer */
+  --accent: #0066ff; /* brand blue — fills, icons, focus rings */
+  --bg: #f8f9fa; /* page background */
+  --surface: #ffffff; /* cards, panels, inputs */
+
+  /* Derived brand steps — every one traceable to the four colours above */
+  --primary-soft: #122a47; /* second stop of the dark gradient */
+  --secondary: var(--primary-soft); /* alias kept so existing rules still work */
+  --accent-ink: #0052cc; /* accent as TEXT on light surfaces — 6.5:1 */
+  --accent-hover: #0052cc; /* filled-button hover — keeps white text at AA */
+  --accent-deep: #0047b3; /* closing stop of the accent gradient */
+  --accent-on-dark: #66a3ff; /* accent as text/icon on navy — 6.9:1 */
+
+  /* Status colours. Base = fill, "-ink" = AA-safe text on light surfaces */
+  --success: #10b981;
+  --success-ink: #047857; /* 5.6:1 on --surface */
+  --success-deep: #065f46;
+  --danger: #ef4444;
+  --danger-ink: #dc2626; /* 4.8:1 on --surface */
+  --danger-deep: #991b1b;
+  --star: #d97706; /* rating icons — 3.2:1 on --surface */
+
+  /* Surfaces & lines */
+  --bg-alt: #eef0f3;
+  --card: var(--surface); /* alias kept so existing rules still work */
+  --border: #e3e6ea; /* decorative hairlines & dividers */
+  --border-strong: #868f9c; /* control borders — 3.3:1, meets AA non-text */
+
+  /* Text on LIGHT surfaces */
+  --text: var(--primary); /* 17.5:1 on --bg */
+  --text-muted: #48586b; /* 6.9:1 on --bg */
+  --text-soft: #5f7185; /* 4.8:1 on --bg — lightest AA-safe tier */
+  --text-invert: #ffffff; /* only ever used on dark or accent fills */
+
+  /* Text on DARK (navy / accent) surfaces */
+  --on-dark: #e6edf5; /* body copy — 14.6:1 on --primary */
+  --on-dark-muted: #a8b6c8; /* secondary copy — 8.5:1 on --primary */
+  --on-dark-soft: rgba(255, 255, 255, 0.75); /* small labels — ~9:1 */
+
+  /* Translucent overlays for elements that sit on a dark surface */
+  --on-dark-1: rgba(255, 255, 255, 0.05); /* raised panel */
+  --on-dark-2: rgba(255, 255, 255, 0.08); /* raised panel, hover */
+  --on-dark-3: rgba(255, 255, 255, 0.15); /* tracks & wells */
+  --on-dark-line: rgba(255, 255, 255, 0.12);
+  --on-dark-line-2: rgba(255, 255, 255, 0.22);
+  --on-dark-line-3: rgba(255, 255, 255, 0.38);
+  --on-dark-line-accent: rgba(102, 163, 255, 0.45);
+  --grid-line: rgba(255, 255, 255, 0.06);
+  --scrim: rgba(10, 25, 47, 0.55); /* drawer / modal backdrop */
+
+  /* Accent tints — soft washes, all one hue */
+  --accent-000: rgba(0, 102, 255, 0);
+  --accent-050: rgba(0, 102, 255, 0.05);
+  --accent-080: rgba(0, 102, 255, 0.08);
+  --accent-120: rgba(0, 102, 255, 0.12);
+  --accent-160: rgba(0, 102, 255, 0.16);
+  --accent-200: rgba(0, 102, 255, 0.2);
+  --accent-400: rgba(0, 102, 255, 0.4);
+
+  /* Status tints */
+  --success-100: rgba(16, 185, 129, 0.1);
+  --success-line: rgba(16, 185, 129, 0.24);
+  --success-600: rgba(16, 185, 129, 0.6);
+  --danger-080: rgba(239, 68, 68, 0.08);
+  --danger-120: rgba(239, 68, 68, 0.12);
+  --danger-line: rgba(239, 68, 68, 0.24);
+
+  /* "Let's go green" band — the one non-brand hue, kept for its meaning */
+  --green-1: #064e3b;
+  --green-2: #065f46;
+  --green-3: #047857;
+  --on-green: #d1fae5;
+  --on-green-muted: #a7f3d0;
+  --on-green-accent: #6ee7b7;
+
+  /* Typography */
+  --font-display: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --fs-display: clamp(2.75rem, 6vw, 4.5rem);
+  --fs-h1: clamp(2.25rem, 4.6vw, 3.5rem);
+  --fs-h2: clamp(1.875rem, 3.4vw, 2.75rem);
+  --fs-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --fs-h4: 1.125rem;
+  --fs-lead: clamp(1.0625rem, 1.3vw, 1.1875rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.9375rem;
+  --fs-xs: 0.8125rem;
+
+  /* Spacing scale (8pt based) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 2.5rem;
+  --sp-8: 3rem;
+  --sp-9: 4rem;
+  --sp-10: 5rem;
+  --section-y: clamp(4.5rem, 9vw, 8rem);
+
+  /* Radii */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* Elevation — soft, layered, never harsh; tinted with the brand navy */
+  --sh-xs: 0 1px 2px rgba(10, 25, 47, 0.05);
+  --sh-sm: 0 2px 8px rgba(10, 25, 47, 0.06);
+  --sh-md: 0 8px 28px rgba(10, 25, 47, 0.08);
+  --sh-lg: 0 20px 50px rgba(10, 25, 47, 0.11);
+  --sh-xl: 0 32px 80px rgba(10, 25, 47, 0.15);
+  --sh-accent: 0 12px 30px rgba(0, 102, 255, 0.28);
+  --sh-accent-sm: 0 6px 18px rgba(0, 102, 255, 0.24);
+  --sh-dark-sm: 0 6px 18px rgba(10, 25, 47, 0.18);
+  --sh-dark-md: 0 14px 32px rgba(10, 25, 47, 0.24);
+  --sh-panel: 0 24px 60px rgba(3, 10, 20, 0.45);
+  --sh-drawer: -20px 0 60px rgba(10, 25, 47, 0.16);
+
+  /* Motion */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 0.18s;
+  --t-base: 0.32s;
+  --t-slow: 0.6s;
+
+  /* Structure */
+  --container: 1240px;
+  --container-narrow: 860px;
+  --header-h: 76px;
+
+  /* Glass — opacity tuned so text over it always clears AA */
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-bg-strong: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(255, 255, 255, 0.7);
+  --glass-dark-bg: rgba(10, 25, 47, 0.72);
+  --glass-dark-border: rgba(255, 255, 255, 0.12);
+
+  /* Gradients — restrained, two-stop, AA-safe end to end */
+  --grad-accent: linear-gradient(
+    135deg,
+    var(--accent) 0%,
+    var(--accent-deep) 100%
+  );
+  --grad-dark: linear-gradient(
+    160deg,
+    var(--primary) 0%,
+    var(--primary-soft) 100%
+  );
+  --grad-text: linear-gradient(120deg, #ffffff 0%, #cfe0ff 60%, #a8c8ff 100%);
+  --grad-surface: linear-gradient(150deg, #eef1f5 0%, #e1e6ec 100%);
+  --grad-green: linear-gradient(
+    150deg,
+    var(--green-1) 0%,
+    var(--green-2) 55%,
+    var(--green-3) 100%
+  );
+
+  /* Ambient blobs behind dark heroes */
+  --blob-a: rgba(0, 102, 255, 0.42);
+  --blob-b: rgba(102, 163, 255, 0.3);
+  --blob-c: rgba(16, 185, 129, 0.18);
+}
